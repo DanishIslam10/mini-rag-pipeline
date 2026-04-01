@@ -27,6 +27,9 @@ async def upload_documents(files: List[UploadFile] = File(...)):
     UPLOAD_DIR = "data"
 
     saved_file_paths = []
+    
+    # ✅ Create folder if it doesn't exist (no error if it exists)
+    os.makedirs(UPLOAD_DIR, exist_ok=True)
 
     for file in files:
 
