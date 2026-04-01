@@ -1,0 +1,48 @@
+|-- .env
+|-- .gitignore
+|-- app
+    |-- api
+        |-- routes.py
+        |-- __pycache__
+            |-- routes.cpython-312.pyc
+    |-- core
+    |-- generation
+        |-- answer_generator.py
+        |-- __pycache__
+            |-- answer_generator.cpython-312.pyc
+    |-- indexing
+        |-- chunking.py
+        |-- embedding_pipeline.py
+        |-- ingestion.py
+        |-- __pycache__
+            |-- chunking.cpython-312.pyc
+            |-- embedding_pipeline.cpython-312.pyc
+            |-- ingestion.cpython-312.pyc
+    |-- main.py
+    |-- retrieval
+        |-- contextual_compression_retriever.py
+        |-- multiquery_retriever.py
+        |-- vector_retriever.py
+        |-- __pycache__
+            |-- contextual_compression_retriever.cpython-312.pyc
+            |-- multiquery_retriever.cpython-312.pyc
+            |-- vector_retriever.cpython-312.pyc
+    |-- __pycache__
+        |-- main.cpython-312.pyc
+|-- data
+    |-- 346447e1-7b32-44e1-980c-6a289df19ccf_Report (2).pdf
+    |-- 6b976261-a53a-4812-bfba-e30f770f4a3a_Payment Reciept.pdf
+    |-- 8d694998-cf5c-4162-b3e1-c393d1161a52_Appointment.pdf
+    |-- chroma_db
+        |-- 8ee58f0f-054b-48d8-9714-f345769a0bb5
+            |-- data_level0.bin
+            |-- header.bin
+            |-- length.bin
+            |-- link_lists.bin
+        |-- chroma.sqlite3
+|-- indexing_pipeline.py
+|-- rag_pipeline.py
+|-- requirements.txt
+|-- __pycache__
+    |-- indexing_pipeline.cpython-312.pyc
+    |-- rag_pipeline.cpython-312.pyc
