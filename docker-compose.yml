@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+  rag-app:
+    build: .
+    container_name: rag_pipeline_container
+    image: mini-rag-pipeline
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      # 🔥 Persist ALL data (PDFs + chroma DB)
+      - ./data:/app/data
+
+    env_file:
+      - .env
+
+    restart: unless-stopped

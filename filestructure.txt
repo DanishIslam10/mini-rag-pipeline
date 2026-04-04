@@ -1,3 +1,4 @@
+|-- .dockerignore
 |-- .env
 |-- .gitignore
 |-- app
@@ -29,18 +30,8 @@
             |-- vector_retriever.cpython-312.pyc
     |-- __pycache__
         |-- main.cpython-312.pyc
-|-- data
-    |-- 909aee82-d527-4e63-9538-fcb910b1c52d_Payment Reciept.pdf
-    |-- chroma_db
-        |-- 7c67b31c-e4dc-48ca-8b66-784126c5acd3
-            |-- data_level0.bin
-            |-- header.bin
-            |-- length.bin
-            |-- link_lists.bin
-        |-- chroma.sqlite3
-    |-- ebec56e0-7673-4f12-a35d-1109b77d1b0b_Appointment.pdf
-    |-- ecec5822-37a7-4522-94b4-42bf8528ca1f_Report (2).pdf
-    |-- f5d65e41-f1d8-41f7-b892-682d38ac798a_form 1.pdf
+|-- docker-compose.yml
+|-- Dockerfile
 |-- indexing_pipeline.py
 |-- rag_pipeline.py
 |-- requirements.txt
