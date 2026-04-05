@@ -30,10 +30,12 @@
             |-- vector_retriever.cpython-312.pyc
     |-- __pycache__
         |-- main.cpython-312.pyc
+|-- data
 |-- docker-compose.yml
 |-- Dockerfile
 |-- indexing_pipeline.py
 |-- rag_pipeline.py
+|-- README.md
 |-- requirements.txt
 |-- __pycache__
     |-- indexing_pipeline.cpython-312.pyc
